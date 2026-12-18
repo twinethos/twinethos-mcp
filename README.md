@@ -2,7 +2,7 @@
 
 # TwinEthos
 
-AI laws, standards and guardrails for your code: cited rules, dates and the guards to build.
+For building: sign in with GitHub, review your app's AI features against AI law, with guards to add.
 
 TwinEthos MCP provides your coding agent with technology signals related to AI laws, what rules apply and the suggested guards your code should have. You can use TwinEthos tools during design, code development, QA tests or code level audits.
 
