@@ -64,7 +64,7 @@ All tools are read-only.
 | `build_plan` | Fix once, cover many jurisdictions: by default the same ranked overview of controls as review_checklist; with view: full and conditions, each control's whole entry: the applicable items grouped by control, so each entry is one guard to add, the rules it addresses, and where binding law on it is in force or coming. A rule whose own fix narrows or replaces the guard is marked (overrides_guard), carries its own fix, and is counted apart. Ranked by reach; paged by next_offset. |
 | `coming_into_force` | Binding obligations that start applying soon, by date, each with its law, citation and (for a coding client that names itself, or with include_guard: true) the guard to add. |
 | `recently_in_force` | Binding obligations that started applying recently, newest first, each with its law, citation and (for a coding client that names itself, or with include_guard: true) the guard to add. |
-| `changes_since` | What changed on or after a date: rule changes since then, plus rules authored and official sources re-captured since then; given controls, all three are scoped to them. |
+| `changes_since` | What changed on or after a date for the controls you name: rule changes since then, plus rules authored and official sources re-captured since then. With no control named, nothing is looked up, and the answer says how to get the ids. |
 
 ## Slash commands
 
